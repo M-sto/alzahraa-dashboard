@@ -14,10 +14,17 @@
     }
     iframe {
       width: 100%;
-      /* نزق الصفحة لفوق بمقدار ارتفاع شريط جوجل (~56px على الموبايل) */
-      height: calc(100% + 56px);
-      margin-top: -54px;
+      /* على الكمبيوتر الشريط أقصر (~36px) */
+      height: calc(100% + 36px);
+      margin-top: -36px;
       border: none;
+    }
+    /* على الموبايل الشريط أطول شوية (~48px) */
+    @media (max-width: 768px) {
+      iframe {
+        height: calc(100% + 48px);
+        margin-top: -48px;
+      }
     }
   </style>
 </head>
